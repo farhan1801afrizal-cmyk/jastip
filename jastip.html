@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>JastipKu Mobile</title>
+
+  <link rel="stylesheet" href="jastp.css">
+
+</head>
+
+<body>
+
+<header>
+
+  <div class="top-header">
+
+    <div class="logo">
+      JastipKu
+    </div>
+
+    <button class="cart-btn" onclick="toggleCart()">
+      🛒 <span id="cart-count">0</span>
+    </button>
+
+  </div>
+
+  <div class="search-box">
+
+    <input
+      type="text"
+      id="search"
+      placeholder="Cari makanan..."
+      onkeyup="searchItems()"
+    >
+
+  </div>
+
+</header>
+
+<div class="banner">
+
+  <h2>Jasa Titip Android</h2>
+
+  <p>
+    Pesan makanan favoritmu lebih mudah,
+    cepat, dan praktis langsung dari HP 📱
+  </p>
+
+</div>
+
+<!-- MENU -->
+<div class="container" id="product-list"></div>
+
+<!-- CART -->
+<div class="cart" id="cart">
+
+  <h2>Keranjang Belanja</h2>
+
+  <div id="cart-items"></div>
+
+  <div class="total">
+    Total: Rp <span id="total-price">0</span>
+  </div>
+
+  <div class="form-group">
+
+    <label>Nama Pemesan</label>
+
+    <input
+      type="text"
+      id="customer-name"
+      placeholder="Masukkan nama"
+    >
+
+  </div>
+
+  <div class="form-group">
+
+    <label>Alamat Lengkap</label>
+
+    <textarea
+      id="customer-address"
+      rows="3"
+      placeholder="Masukkan alamat"
+    ></textarea>
+
+  </div>
+
+  <button class="checkout" onclick="checkout()">
+    Checkout WhatsApp
+  </button>
+
+</div>
+
+<script src="jastip.js"></script>
+
+</body>
+</html>
